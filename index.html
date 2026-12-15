@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viva Italia! | Instituto de Lengua Italiana en Gualeguaychú</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/jpeg" href="img/VivaItalia.jpeg" />
+</head>
+
+<body>
+  <div class="tricolor-bar" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#inicio" class="brand">
+        <img
+          src="img/VivaItalia.jpeg"
+          alt="Logo de Viva Italia!"
+          class="brand-logo"
+          onerror="this.style.display='none'"
+        />
+      </a>
+
+      <button class="menu-btn" id="menu-btn" aria-label="Abrir menú">☰</button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#cursos">Cursos</a>
+        <a href="#metodo">Método</a>
+        <a href="#expresiones">Lingua viva</a>
+        <a href="#galeria">El aula</a>
+        <a href="#preguntas">Dudas</a>
+        <a href="#contacto" class="btn btn-sm btn-primary">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+            <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+          </svg>
+          WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Presencial en Gualeguaychú y Online</span>
+          <h1>Aprendé italiano fácil, práctico y conectado con su cultura</h1>
+          <p class="hero-copy">
+            Instituto de lengua italiana para adultos y niños. Grupos reducidos
+            y clases individuales, material en PDF incluido y preparación para
+            examen PLIDA.
+          </p>
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary">Consultar horarios</a>
+            <a href="#cursos" class="btn btn-outline">Ver cursos</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div>
+              <strong>Grupos reducidos</strong>
+              <span>También formato individual</span>
+            </div>
+            <div>
+              <strong>PDF incluido</strong>
+              <span>Material de práctica semanal</span>
+            </div>
+            <div>
+              <strong>Examen PLIDA</strong>
+              <span>Preparación específica</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card">
+          <h2>Las 4 bases de cada clase</h2>
+          <p>
+            Aprender italiano es entrar en un mundo de gestos, música, historia
+            y vida cotidiana.
+          </p>
+          <ul class="check-list">
+            <li>Gramática clara como estructura</li>
+            <li>Lectura para sumar vocabulario y cultura</li>
+            <li>Escritura para ordenar ideas con precisión</li>
+            <li>Conversación real para ganar fluidez</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="cursos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Cursos y modalidades</h2>
+          <p>Elegí según tu objetivo y tu disponibilidad semanal.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrar cursos">
+          <button type="button" class="filter-btn active" data-filter="todos">Todos</button>
+          <button type="button" class="filter-btn" data-filter="adultos">Adultos</button>
+          <button type="button" class="filter-btn" data-filter="ninos">Niños</button>
+          <button type="button" class="filter-btn" data-filter="plida">Examen PLIDA</button>
+        </div>
+
+        <div class="cards-grid" id="cursos-grid"></div>
+      </div>
+    </section>
+
+    <section id="metodo" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <h2>Idioma y cultura en cada encuentro</h2>
+          <p>Clases semanales sin estrés, enfocadas en usar la lengua de verdad.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+              </svg>
+            </span>
+            <h3>Expresiones cotidianas</h3>
+            <p>
+              Cómo hablan los italianos todos los días, desde muletillas
+              reales hasta situaciones de viaje, café o charla entre amigos.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <line x1="2" y1="12" x2="22" y2="12" />
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+              </svg>
+            </span>
+            <h3>Cultura e historia viva</h3>
+            <p>
+              Música, arte, tradiciones y costumbres regionales integradas en
+              las lecturas y conversaciones de clase.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <span class="icon-box" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+              </svg>
+            </span>
+            <h3>Material en PDF incluido</h3>
+            <p>
+              Guías claras para repasar cómodo desde tu casa y acompañar cada
+              clase paso a paso.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+        <section id="expresiones" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Italiano de todos los días</h2>
+          <p>Escuchá cómo suenan y tocá cada tarjeta para ver un ejemplo real.</p>
+        </div>
+
+        <div class="expr-grid">
+          <article
+            class="expr-card"
+            data-uso="Se usa cuando no sabés o dudás: «¿A qué hora sale el tren?» — «Boh!»"
+          >
+            <div class="expr-head">
+              <span class="expr-word">Boh</span>
+              <button type="button" class="audio-btn" data-say="Boh" aria-label="Escuchar Boh en italiano">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                </svg>
+                Oír
+              </button>
+            </div>
+            <span class="expr-meaning">«Ni idea / no sé»</span>
+            <span class="expr-hint">Ver ejemplo ➔</span>
+          </article>
+
+          <article
+            class="expr-card"
+            data-uso="Marca duda o resignación suave: «Mah, speriamo bene» (y... ojalá salga bien)."
+          >
+            <div class="expr-head">
+              <span class="expr-word">Mah</span>
+              <button type="button" class="audio-btn" data-say="Mah, speriamo bene" aria-label="Escuchar Mah en italiano">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                </svg>
+                Oír
+              </button>
+            </div>
+            <span class="expr-meaning">«Mmm / quién sabe»</span>
+            <span class="expr-hint">Ver ejemplo ➔</span>
+          </article>
+
+          <article
+            class="expr-card"
+            data-uso="Sirve para cerrar o cambiar de tema: «Beh, andiamo!» (bueno, ¡vamos!)."
+          >
+            <div class="expr-head">
+              <span class="expr-word">Beh</span>
+              <button type="button" class="audio-btn" data-say="Beh, andiamo!" aria-label="Escuchar Beh en italiano">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                </svg>
+                Oír
+              </button>
+            </div>
+            <span class="expr-meaning">«Bueno / entonces»</span>
+            <span class="expr-hint">Ver ejemplo ➔</span>
+          </article>
+
+          <article
+            class="expr-card"
+            data-uso="Expresa deseo fuerte: «¿Tomamos un café en Roma?» — «Magari!»"
+          >
+            <div class="expr-head">
+              <span class="expr-word">Magari</span>
+              <button type="button" class="audio-btn" data-say="Magari!" aria-label="Escuchar Magari en italiano">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                </svg>
+                Oír
+              </button>
+            </div>
+            <span class="expr-meaning">«¡Ojalá! / ¡me encantaría!»</span>
+            <span class="expr-hint">Ver ejemplo ➔</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="galeria" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <h2>El aula y el día a día</h2>
+          <p>Hacé clic en cualquier foto para ampliarla.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img
+              src="img/aula-1.jpg"
+              alt="Espacio de clases de Viva Italia! en Gualeguaychú"
+            />
+            <figcaption>Aula en Gualeguaychú</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/material-pdf.jpg"
+              alt="Apuntes y material en PDF de práctica semanal"
+            />
+            <figcaption>Material propio en PDF</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="img/encuentro-alumnos.jpg"
+              alt="Encuentro grupal de alumnos de Viva Italia!"
+            />
+            <figcaption>Comunidad de alumnos</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="preguntas" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>Preguntas frecuentes</h2>
+        </div>
+
+        <div class="faq-list">
+          <button type="button" class="faq-q" aria-expanded="false">
+            ¿Necesito saber algo de italiano para empezar?
+          </button>
+          <div class="faq-a">
+            <p>
+              No. Podés arrancar desde cero paso a paso, o sumarte a un grupo
+              acorde a lo que ya sepas.
+            </p>
+          </div>
+          <button type="button" class="faq-q" aria-expanded="false">
+            ¿Las clases son presenciales o también online?
+          </button>
+          <div class="faq-a">
+            <p>
+              Hay ambas modalidades: presencial en Gualeguaychú y online en
+              vivo, en grupos reducidos o formato individual.
+            </p>
+          </div>
+
+          <button type="button" class="faq-q" aria-expanded="false">
+            ¿Incluyen material de estudio?
+          </button>
+          <div class="faq-a">
+            <p>
+              Sí, el material en PDF está incluido y pensado para acompañar
+              cada encuentro semanal.
+            </p>
+          </div>
+
+          <button type="button" class="faq-q" aria-expanded="false">
+            ¿Preparan para certificaciones internacionales?
+          </button>
+          <div class="faq-a">
+            <p>
+              Sí, contamos con preparación específica para el examen PLIDA.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+        <section id="contacto" class="section section-warm">
+      <div class="container contact-grid">
+        <div>
+          <h2>Escribinos y reservá tu lugar</h2>
+          <p>
+            Completá tus datos y se abre WhatsApp con el mensaje armado. Te
+            respondemos con los días, horarios y cupos disponibles según lo que
+            estés buscando.
+          </p>
+          <ul class="check-list">
+            <li>Te orientamos si empezás desde cero o ya tenés base</li>
+            <li>Opciones presenciales en Gualeguaychú y online en vivo</li>
+            <li>Respuesta directa sin formularios eternos</li>
+          </ul>
+        </div>
+
+        <form id="consulta-form" class="contact-form">
+          <label for="nombre">
+            Nombre y apellido
+            <input type="text" id="nombre" required placeholder="Ej: Lucía Gómez" />
+          </label>
+
+          <label for="nivel">
+            ¿Qué curso te interesa?
+            <select id="nivel">
+              <option value="Italiano para adultos">Italiano para adultos</option>
+              <option value="Italiano para niños">Italiano para niños</option>
+              <option value="Preparación examen PLIDA">Preparación examen PLIDA</option>
+              <option value="Clases individuales">Clases individuales</option>
+            </select>
+          </label>
+
+          <label for="modalidad">
+            Modalidad preferida
+            <select id="modalidad">
+              <option value="Presencial en Gualeguaychú">Presencial en Gualeguaychú</option>
+              <option value="Online">Online</option>
+              <option value="Indistinto">Indistinto</option>
+            </select>
+          </label>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+              <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+            </svg>
+            Enviar consulta por WhatsApp
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="brand">
+        <!-- <img src="img/VivaItalia.jpeg" alt="Logo de Viva Italia!" class="brand-logo"  onerror="this.style.display='none'" /> -->   
+            <strong class="brand-name">Viva Italia!</strong>
+          </a>
+          <p>
+            Instituto de lengua y cultura italiana en Gualeguaychú y modalidad
+            online. Grupos reducidos, clases individuales y examen PLIDA.
+          </p>
+        </div>
+
+        <div>
+          <h4>Secciones</h4>
+          <ul class="footer-links">
+            <li><a href="#cursos">Cursos y modalidades</a></li>
+            <li><a href="#metodo">Método y cultura</a></li>
+            <li><a href="#expresiones">Lingua viva</a></li>
+            <li><a href="#galeria">El aula</a></li>
+            <li><a href="#preguntas">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contacto</h4>
+          <ul class="footer-links">
+            <li class="footer-social-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span>Gualeguaychú, Entre Ríos</span>
+            </li>
+            <li class="footer-social-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21" />
+                <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
+              </svg>
+              <a data-wa-directo href="https://wa.me" target="_blank" rel="noopener noreferrer">
+                WhatsApp directo
+              </a>
+            </li>
+            <li class="footer-social-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                Instagram (@viva_italia_ninu)
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="anio"></span> Viva Italia! · Todos los derechos reservados.</span>
+        <a class="dev-badge" href="https://jsgtecno.com.ar" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+          <span>Desarrollado por <strong>JSG Tecno</strong></span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button type="button" class="lightbox-close" aria-label="Cerrar">×</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
