@@ -9,6 +9,14 @@ const CURSOS = [
       "Clases dinámicas una vez por semana con PDF incluido, desde cero hasta niveles avanzados.",
     modalidad: "Presencial u online · Grupos reducidos o individual"
   },
+    {
+    categoria: "adolescentes",
+    etiqueta: "Jóvenes",
+    titulo: "Italiano para adolescentes",
+    descripcion:
+      "Encuentros participativos para incorporar el idioma desde la práctica oral, música y cultura actual.",
+    modalidad: "Presencial en Gualeguaychú u online"
+  },
   {
     categoria: "ninos",
     etiqueta: "Infancias",
