@@ -25,14 +25,15 @@ const CURSOS = [
       "Primer acercamiento al idioma y la cultura italiana con actividades lúdicas y cupos cuidados.",
     modalidad: "Consultar edades y horarios vigentes"
   },
-  {
+   {
     categoria: "plida",
     etiqueta: "Certificación",
-    titulo: "Preparación examen PLIDA",
+    titulo: "Preparación exámenes PLIDA",
     descripcion:
-      "Acompañamiento enfocado en las cuatro habilidades evaluadas para llegar con seguridad a rendir.",
+      "Acompañamiento enfocado en las cuatro habilidades evaluadas para que rindas luego en el ente certificador oficial más cercano.",
     modalidad: "Grupal o individual"
   }
+
 ];
 
 function renderCursos(filtro = "todos") {
